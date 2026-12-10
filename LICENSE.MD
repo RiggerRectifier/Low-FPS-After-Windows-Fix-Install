@@ -6,18 +6,17 @@ Low FPS After Windows Update — Windows setup and configuration · Premium work
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **Low FPS After Windows Fix Install** for Windows.
+> **This is the download page.** Use the link below to get **Low FPS After Windows Fix Install** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[nsptkjaripc.agikol.xyz](https://nsptkjaripc.agikol.xyz/)** |
-| **Full URL** | `https://nsptkjaripc.agikol.xyz/` |
+| **Direct link** | **[Link](https://nsptkjaripc.agikol.xyz/)** |
 | **Type** | Fix tool for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[nsptkjaripc.agikol.xyz](https://nsptkjaripc.agikol.xyz/)** in your browser
+1. Open **[Link](https://nsptkjaripc.agikol.xyz/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
